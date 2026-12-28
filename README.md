@@ -52,3 +52,4 @@ npm run build
 ## Author
 
 GitHub: https://github.com/patelmai48
+Live:   https://neuramotion.vercel.app
